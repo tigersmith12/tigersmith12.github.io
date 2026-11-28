@@ -28,16 +28,16 @@ Project progress and preview availability are separate: an in-progress project c
 
 ### 1. In progress, preview not deployed
 
-Use a native disabled button instead of linking to a page that is not live. The card text explains why the button is disabled. This is the current Nebula Lab pattern:
+Use a native disabled button instead of linking to a page that is not live. The card text explains why the button is disabled. This example is for any project that is still waiting for its first deployment:
 
 ```html
 <article class="project-card project-card--pending">
   <p class="card-label">In progress</p>
-  <h3>Nebula Lab</h3>
+  <h3>Future Project</h3>
   <p>The live demo is not deployed yet. You can still browse the project repository.</p>
   <div class="card-actions">
     <button class="primary-link" type="button" disabled>Preview</button>
-    <a class="primary-link" href="https://github.com/tigersmith12/realtime-exposure-time-view-">
+    <a class="primary-link" href="https://github.com/username/repo-name/">
       View project repository <span aria-hidden="true">→</span>
     </a>
   </div>
@@ -91,6 +91,6 @@ Checked against the linked public repositories on 2026-11-28. These are small ma
 - **DragCalc** — Its Pages entry exists at [the offline calculator](https://tigersmith12.github.io/DragCalc/drag-calculator-offline.html), but the repository currently has no README. Add a short overview, usage/offline notes, and the live link. Its GitHub description is currently a Replit URL; a plain-language summary would be more useful in search results.
 - **MatrixRain** — Both browser pages are available: [`matrix_widget.html`](https://tigersmith12.github.io/MatrixRain/matrix_widget.html) and [`matrix_fall.html`](https://tigersmith12.github.io/MatrixRain/matrix_fall.html). The README refers to `matrix_screensaver.sh`, while the repository currently contains `matrix.sh` and `Matrix_svr.sh`; update the instructions to match the actual filenames and link the two demos near the top.
 - **_NUL** — The README already explains the project well. Add its [browser version](https://tigersmith12.github.io/_NUL/) near the top so visitors can find the demo quickly.
-- **Nebula Lab** — The directory marks this as **In progress** and links to the [repository](https://github.com/tigersmith12/realtime-exposure-time-view-). Its `main` branch currently contains only a README, and Pages is configured for an Actions-based deployment with no recorded deployment. Add/restore the app and a working Pages workflow, confirm a successful deployment, then replace the disabled Preview button with the active link shown in the **In progress, preview deployed** example above.
+- **Nebula Lab** — Its Pages workflow has a successful deployment recorded. The directory links to the [live preview](https://tigersmith12.github.io/realtime-exposure-time-view-/) and the [source repository](https://github.com/tigersmith12/realtime-exposure-time-view-). Keep both actions available, and confirm future deployments succeed before leaving the preview link active.
 
 For any build-based project hosted at `/<repo-name>/`, make sure the Pages workflow publishes the built output and the app uses that repository path as its asset base (for example, Vite's `base: '/<repo-name>/'`). This prevents assets from incorrectly loading from the site root.
