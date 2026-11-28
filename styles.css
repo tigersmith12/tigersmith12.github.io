@@ -176,6 +176,7 @@ main {
   border-radius: 0.35rem;
   background: var(--color-link);
   color: #ffffff;
+  font: inherit;
   font-weight: 650;
   line-height: 1.3;
   text-align: center;
@@ -186,6 +187,14 @@ main {
   border-color: var(--color-link-hover);
   background: var(--color-link-hover);
   color: #ffffff;
+}
+
+.primary-link:disabled,
+.primary-link:disabled:hover {
+  border-color: var(--color-border);
+  background: #e8edf1;
+  color: var(--color-muted);
+  cursor: not-allowed;
 }
 
 .primary-link:focus-visible {
